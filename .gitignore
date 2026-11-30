@@ -1,0 +1,8 @@
+# compiled binaries
+a.out
+hello
+*.o
+*.exe
+
+# build dirs
+build/
